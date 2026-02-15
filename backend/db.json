@@ -1,0 +1,478 @@
+{
+  "users": [
+    {
+      "id": "cee0beab-aa97-4949-b633-60011fa738bf",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "role": "ADMIN"
+    },
+    {
+      "id": "29b64d9c-2176-4e83-8241-2bdd9ec2e8b9",
+      "name": "Priya Buwade",
+      "email": "p@gmail.com",
+      "password": "priya@123",
+      "role": "USER"
+    },
+    {
+      "id": "cd536383-f51e-4ddf-be70-bd864ed7f2ef",
+      "name": "Vidhi Buwade",
+      "email": "vidhi@gmail.com",
+      "password": "vidhi@123",
+      "role": "USER"
+    }
+  ],
+  "movies": [
+    {
+      "title": "Avengers_Infinity_War",
+      "poster": "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:732/h:1069/q:75/https://bleedingcool.com/wp-content/uploads/2018/04/avengers-infinity-war-poster-6.jpg",
+      "language": "English",
+      "city": "Bengaluru",
+      "duration": "3",
+      "cast": [
+        "Iron Man (Tony Stark)",
+        "Captain America (Steve Rogers)",
+        "Thor",
+        "Hulk (Bruce Banner)"
+      ],
+      "rating": 4,
+      "price": 2000,
+      "showtimes": [
+        "10AM-1PM"
+      ],
+      "id": "693d9014-bb59-4c16-9784-d3cb7453e5ce"
+    },
+    {
+      "id": "6de76b28-d5a6-43bb-93c0-e9ebfebef3e6",
+      "title": "Spider-Man: Across the Spider-Verse ",
+      "poster": "https://mattiekellyartscenter.org/wp-content/uploads/2024/08/AcrossTheSpider-verse_Key-Art_Square_v1.jpg",
+      "language": "Hindi",
+      "city": "Indore",
+      "duration": "2",
+      "cast": [
+        "Jack Quaid",
+        "Shameik Moore",
+        "Oscar Isaac"
+      ],
+      "rating": 4.2,
+      "price": 1000,
+      "showtimes": [
+        "2AM-4PM"
+      ]
+    },
+    {
+      "id": "b335d8ff-622b-407a-9b03-be5c4dd8677b",
+      "title": "Puss in Boots: The Last Wish",
+      "poster": "https://blacknerdproblems.com/wp-content/uploads/2023/03/Puss-in-Boots-The-Last-Wish-Cover-1024x576.webp",
+      "language": "English",
+      "city": "Bengaluru",
+      "duration": "2h 30m",
+      "cast": [
+        "Antonio",
+        "Salma Hayek",
+        "Florence Pugh"
+      ],
+      "rating": 3.9,
+      "price": 2000,
+      "showtimes": [
+        "6PM-8:30PM"
+      ]
+    },
+    {
+      "id": "b9ae0bba-d783-4801-af63-ab737e6a978c",
+      "title": "Wake Up Dead Man: A Knives Out Mystery",
+      "poster": "https://usmfreepress.org/wp-content/uploads/2025/12/Source_-Netflix-1200x675.jpg",
+      "language": "Engllish",
+      "city": "Bengaluru",
+      "duration": "3",
+      "cast": [
+        "Daniel Craig",
+        "Josh Brolin",
+        "Cailee Spaeny",
+        "Andrew Scott"
+      ],
+      "rating": 4.2,
+      "price": 1000,
+      "showtimes": [
+        "10AM-1PM"
+      ]
+    },
+    {
+      "id": "5027e761-cee0-443f-af71-abb1bac4f44f",
+      "title": "Chhaava",
+      "poster": "https://viralvideos.theprinttru.com/wp-content/uploads/2025/02/hq720.jpg",
+      "language": "Hindi",
+      "city": "Bengaluru",
+      "duration": "2h 41m",
+      "cast": [
+        "Akshaye Khanna",
+        "Vicky Kaushal",
+        "Diana Penty",
+        "Rashmika Mandanna"
+      ],
+      "rating": 5,
+      "price": 1000,
+      "showtimes": [
+        "2AM-4:41PM"
+      ]
+    },
+    {
+      "id": "ebcdea65-5876-40f9-bc52-568d5ccbf1b7",
+      "title": "Mahavatar Narsimha ",
+      "poster": "https://www.dxbnewsnetwork.com/upload/newsimage/2025/09/19/Mahavatar_Narsimha_Indias_New_Animated_Epic_Changing_Cinema_Forever.jpg",
+      "language": "Hindi",
+      "city": "Bengaluru",
+      "duration": "2h 21m",
+      "cast": [
+        "Harjeet Walia",
+        "Haripriya",
+        "Sanchit Wartak",
+        "Saanawari Yagnik"
+      ],
+      "rating": 5,
+      "price": 2000,
+      "showtimes": [
+        "9AM-11:21PM"
+      ]
+    },
+    {
+      "id": "edba58bd-5aec-47c9-84db-ce7be461c999",
+      "title": "De De Pyaar De 2",
+      "poster": "https://static.toiimg.com/thumb/msid-126151345,imgsize-94548,width-400,resizemode-4/126151345.jpg",
+      "language": "Hindi",
+      "city": "Bengaluru",
+      "duration": "2h 26m",
+      "cast": [
+        "Ajay Devgn",
+        "Rakul Preet Singh",
+        "R.Madhava",
+        "Gautami Kapoor",
+        "Meezaan Jafri",
+        "Jaaved",
+        "Jaafri"
+      ],
+      "rating": 3.5,
+      "price": 500,
+      "showtimes": [
+        "6PM-8:26PM"
+      ]
+    },
+    {
+      "id": "f4ef71f7-edda-48b6-b9eb-6f592e484b29",
+      "title": " Kesari Chapter 2",
+      "poster": "https://s1.dmcdn.net/v/YHZWM1e2AEy2KTZPU/x1080",
+      "language": "Hindi",
+      "city": "Bengaluru",
+      "duration": "2h 15m",
+      "cast": [
+        "Akshay Kumar",
+        "Ananya Panday",
+        "Regina Cassandra",
+        "Mark Bennington"
+      ],
+      "rating": 4.1,
+      "price": 800,
+      "showtimes": [
+        "10AM-12:15PM"
+      ]
+    },
+    {
+      "title": "Jawan",
+      "poster": "https://i0.wp.com/shikipedia.com/wp-content/uploads/2023/09/jawan-movie.jpg?fit=1280%2C720&ssl=1",
+      "language": "Hindi",
+      "city": "Delhi",
+      "duration": "2h 49m",
+      "cast": [
+        "Shah Rukh Khan",
+        "Nayanthara",
+        "Vijay Sethupathi"
+      ],
+      "rating": 4.5,
+      "price": 300,
+      "showtimes": [
+        "9:30 AM",
+        "1:00 PM",
+        "5:00 PM",
+        "9:00 PM"
+      ],
+      "id": "m2"
+    },
+    {
+      "title": "12th Fail",
+      "poster": "https://i.scdn.co/image/ab67616d0000b273d9ca1caaf7e03ed71d6554e8",
+      "language": "Hindi",
+      "city": "Pune",
+      "duration": "2h 27m",
+      "cast": [
+        "Vikrant Massey",
+        "Medha Shankar"
+      ],
+      "rating": 4.8,
+      "price": 500,
+      "showtimes": [
+        "11:00 AM",
+        "3:00 PM",
+        "7:00 PM"
+      ],
+      "id": "m3"
+    },
+    {
+      "title": "Fighter",
+      "poster": "https://upperstall.com/wp-content/uploads/2024/01/Fighter-Header.jpg",
+      "language": "Hindi",
+      "city": "Bangalore",
+      "duration": "2h 46m",
+      "cast": [
+        "Hrithik Roshan",
+        "Deepika Padukone"
+      ],
+      "rating": 4,
+      "price": 600,
+      "showtimes": [
+        "10:30 AM",
+        "2:30 PM",
+        "6:30 PM"
+      ],
+      "id": "m4"
+    },
+    {
+      "id": "e1",
+      "title": "Avengers: Infinity War",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg",
+      "language": "English",
+      "city": "Mumbai",
+      "duration": "2h 40m",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Scarlett Johansson"
+      ],
+      "rating": 4.7,
+      "price": 350,
+      "showtimes": [
+        "11:00 AM",
+        "3:30 PM",
+        "8:00 PM"
+      ]
+    },
+    {
+      "title": "Spider-Man: No Way Home",
+      "poster": "https://images.justwatch.com/poster/300177312/s718/spider-man-no-way-home.jpg",
+      "language": "English",
+      "city": "Hyderabad",
+      "duration": "2h 28m",
+      "cast": [
+        "Tom Holland",
+        "Zendaya",
+        "Benedict Cumberbatch"
+      ],
+      "rating": 4.6,
+      "price": 450,
+      "showtimes": [
+        "10:00 AM",
+        "1:30 PM",
+        "6:00 PM",
+        "9:30 PM"
+      ],
+      "id": "e2"
+    },
+    {
+      "title": "Oppenheimer",
+      "poster": "https://newshour-classroom-tc.digi-producers.pbs.org/uploads/images/2023/08/Oppenheimer-Christopher-Nolan-0-1.width-1024.jpg",
+      "language": "English",
+      "city": "Chennai",
+      "duration": "3h 0m",
+      "cast": [
+        "Cillian Murphy",
+        "Emily Blunt",
+        "Robert Downey Jr."
+      ],
+      "rating": 4.5,
+      "price": 380,
+      "showtimes": [
+        "12:00 PM",
+        "4:00 PM",
+        "9:00 PM"
+      ],
+      "id": "e3"
+    },
+    {
+      "title": "The Batman",
+      "poster": "https://filmmusiccentral.com/wp-content/uploads/2022/04/share.jpg?w=624",
+      "language": "English",
+      "city": "Pune",
+      "duration": "2h 56m",
+      "cast": [
+        "Robert Pattinson",
+        "Zoë Kravitz"
+      ],
+      "rating": 4.2,
+      "price": 320,
+      "showtimes": [
+        "1:00 PM",
+        "5:30 PM",
+        "10:00 PM"
+      ],
+      "id": "e4"
+    },
+    {
+      "title": "Dunki",
+      "poster": "https://www.yashrajfilms.com/images/default-source/movies/dunki/dunki_767x430.jpg?sfvrsn=a622dfcc_1",
+      "language": "Hindi",
+      "city": "Mumbai",
+      "duration": "2h 41m",
+      "cast": [
+        "Shah Rukh Khan",
+        "Taapsee Pannu"
+      ],
+      "rating": 4.1,
+      "price": 260,
+      "showtimes": [
+        "10:00 AM",
+        "1:30 PM",
+        "6:00 PM",
+        "9:30 PM"
+      ],
+      "id": "h5"
+    },
+    {
+      "title": "Tiger 3",
+      "poster": "https://m.media-amazon.com/images/S/pv-target-images/0d173bf911301dff694f12bb90f588c83c82a54f1c49d86e25495f9fa99b4806.jpg",
+      "language": "Hindi",
+      "city": "Delhi",
+      "duration": "2h 36m",
+      "cast": [
+        "Salman Khan",
+        "Katrina Kaif",
+        "Emraan Hashmi"
+      ],
+      "rating": 4,
+      "price": 300,
+      "showtimes": [
+        "9:00 AM",
+        "12:30 PM",
+        "5:00 PM",
+        "9:00 PM"
+      ],
+      "id": "h6"
+    },
+    {
+      "title": "Sam Bahadur",
+      "poster": "https://english.cdn.zeenews.com/sites/default/files/2023/11/06/1311754-sam-bahadur.jpg",
+      "language": "Hindi",
+      "city": "Pune",
+      "duration": "2h 30m",
+      "cast": [
+        "Vicky Kaushal",
+        "Sanya Malhotra"
+      ],
+      "rating": 4.4,
+      "price": 240,
+      "showtimes": [
+        "11:00 AM",
+        "3:00 PM",
+        "7:30 PM"
+      ],
+      "id": "h7"
+    },
+    {
+      "title": "Rocky Aur Rani Kii Prem Kahaani",
+      "poster": "https://anandkumarrsonfilms.com/wp-content/uploads/2023/08/rarpk-poster.jpeg",
+      "language": "Hindi",
+      "city": "Bangalore",
+      "duration": "2h 59m",
+      "cast": [
+        "Ranveer Singh",
+        "Alia Bhatt"
+      ],
+      "rating": 4.2,
+      "price": 250,
+      "showtimes": [
+        "10:30 AM",
+        "2:30 PM",
+        "6:30 PM",
+        "10:00 PM"
+      ],
+      "id": "h8"
+    },
+    {
+      "title": "Pathaan",
+      "poster": "https://i.ytimg.com/vi/erLgHUpnN_k/maxresdefault.jpg",
+      "language": "Hindi",
+      "city": "Hyderabad",
+      "duration": "2h 26m",
+      "cast": [
+        "Shah Rukh Khan",
+        "Deepika Padukone",
+        "John Abraham"
+      ],
+      "rating": 4.5,
+      "price": 320,
+      "showtimes": [
+        "9:30 AM",
+        "1:00 PM",
+        "5:30 PM",
+        "9:30 PM"
+      ],
+      "id": "h9"
+    },
+    {
+      "title": "Zara Hatke Zara Bachke",
+      "poster": "https://images.zoomnews.com/thumb/msid-100736199,width-1280,height-720,resizemode-75/100736199.jpg",
+      "language": "Hindi",
+      "city": "Indore",
+      "duration": "2h 12m",
+      "cast": [
+        "Vicky Kaushal",
+        "Sara Ali Khan"
+      ],
+      "rating": 3.9,
+      "price": 200,
+      "showtimes": [
+        "11:15 AM",
+        "3:15 PM",
+        "8:00 PM"
+      ],
+      "id": "h10"
+    },
+    {
+      "title": "OMG 2",
+      "poster": "https://images.firstpost.com/uploads/2023/08/omgtra.jpg?im=FitAndFill=(596,336)",
+      "language": "Hindi",
+      "city": "Ahmedabad",
+      "duration": "2h 35m",
+      "cast": [
+        "Akshay Kumar",
+        "Pankaj Tripathi"
+      ],
+      "rating": 4.6,
+      "price": 230,
+      "showtimes": [
+        "10:00 AM",
+        "2:00 PM",
+        "6:00 PM"
+      ],
+      "id": "h11"
+    },
+    {
+      "title": "Bholaa",
+      "poster": "https://resizing.flixster.com/jjDgUqe2aJwKxyZ3OxyUyE6cDto=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23615001_v_v9_ab.jpg",
+      "language": "Hindi",
+      "city": "Nagpur",
+      "duration": "2h 24m",
+      "cast": [
+        "Ajay Devgn",
+        "Tabu"
+      ],
+      "rating": 3.8,
+      "price": 210,
+      "showtimes": [
+        "12:00 PM",
+        "4:30 PM",
+        "9:00 PM"
+      ],
+      "id": "h12"
+    }
+  ],
+  "bookings": []
+}
